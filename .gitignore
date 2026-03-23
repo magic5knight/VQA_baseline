@@ -1,0 +1,33 @@
+.vscode/*
+vizwiz/*
+__pycache__/modelArchitecture.cpython-311.pyc
+*.csv
+Saved_Models/*.pth
+*.pyc
+# Python
+__pycache__/
+*.pyc
+
+# Dataset
+data/
+dataset/
+
+# Model weights
+*.pt
+*.pth
+*.ckpt
+
+# Outputs
+outputs/
+checkpoints/
+
+# Logs
+logs/
+*.log
+
+# Notebook checkpoints
+.ipynb_checkpoints/
+
+# Environment
+venv/
+.env

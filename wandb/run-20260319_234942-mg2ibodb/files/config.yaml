@@ -1,0 +1,133 @@
+_wandb:
+    value:
+        cli_version: 0.25.1
+        e:
+            yd7t4dc93248k5jyj3yc3bfh2sfml70g:
+                args:
+                    - --mode
+                    - optuna
+                    - --stage
+                    - "1"
+                    - --trials
+                    - "10"
+                    - --trial-epochs
+                    - "100"
+                    - --wandb
+                codePath: main.py
+                codePathLocal: main.py
+                cpu_count: 6
+                cpu_count_logical: 12
+                cudaVersion: "12.7"
+                disk:
+                    /:
+                        total: "524286947328"
+                        used: "380846346240"
+                email: tuantranphuong@gmail.com
+                executable: D:\PhD - resources\Model resourses\VQA_VizWiz\Model\Scripts\python.exe
+                gpu: NVIDIA GeForce RTX 3060
+                gpu_count: 1
+                gpu_nvidia:
+                    - architecture: Ampere
+                      cudaCores: 3584
+                      memoryTotal: "12884901888"
+                      name: NVIDIA GeForce RTX 3060
+                      uuid: GPU-b0eac7de-e3df-43b9-6224-6e9a8510b68b
+                host: magicknight_pc
+                memory:
+                    total: "34180567040"
+                os: Windows-10-10.0.26200-SP0
+                program: D:\PhD - resources\Model resourses\test model\Visual-Question-Answering\main.py
+                python: CPython 3.10.5
+                root: D:\PhD - resources\Model resourses\test model\Visual-Question-Answering
+                startedAt: "2026-03-19T16:49:42.603031Z"
+                writerId: yd7t4dc93248k5jyj3yc3bfh2sfml70g
+        m: []
+        python_version: 3.10.5
+        t:
+            "1":
+                - 1
+                - 5
+                - 35
+                - 41
+                - 53
+            "2":
+                - 1
+                - 5
+                - 35
+                - 41
+                - 53
+            "3":
+                - 2
+                - 13
+                - 16
+                - 61
+            "4": 3.10.5
+            "5": 0.25.1
+            "8":
+                - 3
+            "12": 0.25.1
+            "13": windows-amd64
+batch_size:
+    value: 32
+device:
+    value: cuda
+early_stopping:
+    value: true
+early_stopping_min_delta:
+    value: 0.0001
+early_stopping_patience:
+    value: 5
+early_stopping_save_best:
+    value: false
+epochs:
+    value: 100
+eta_min:
+    value: 0
+factor:
+    value: 0.5
+gamma:
+    value: 0.1
+hidden_size:
+    value: 512
+lr:
+    value: 0.0004778832451285984
+min_lr:
+    value: 0
+model_name:
+    value: ViT-L/14@336px
+num_classes:
+    value: 68
+optimizer:
+    value: adam
+output_path:
+    value: ./Output/baseline/
+patience:
+    value: 2
+plateau_mode:
+    value: min
+save_every:
+    value: 100
+scheduler:
+    value: none
+scheduler_metric:
+    value: val/loss
+seed:
+    value: 42
+stage:
+    value: 1
+step_size:
+    value: 10
+t_max:
+    value: 500
+wandb:
+    value: true
+wandb_entity:
+    value: null
+wandb_project:
+    value: vizwiz-vqa
+wandb_run_name:
+    value: vizwiz-vqa_20260319_234642_s1_trial5
+wandb_tags:
+    value: null
+weight_decay:
+    value: 0

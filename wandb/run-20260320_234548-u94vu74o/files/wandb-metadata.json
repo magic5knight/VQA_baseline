@@ -1,0 +1,24 @@
+{
+  "os": "Windows-10-10.0.26200-SP0",
+  "python": "CPython 3.10.5",
+  "startedAt": "2026-03-20T16:45:48.995277Z",
+  "args": [
+    "--mode",
+    "optuna",
+    "--stage",
+    "1",
+    "--trials",
+    "1",
+    "--trial-epochs",
+    "100",
+    "--wandb"
+  ],
+  "program": "D:\\PhD - resources\\Model resourses\\test model\\Visual-Question-Answering\\main.py",
+  "codePath": "main.py",
+  "codePathLocal": "main.py",
+  "email": "tuantranphuong@gmail.com",
+  "root": "D:\\PhD - resources\\Model resourses\\test model\\Visual-Question-Answering",
+  "host": "magicknight_pc",
+  "executable": "D:\\PhD - resources\\Model resourses\\VQA_VizWiz\\Model\\Scripts\\python.exe",
+  "writerId": "p1kp6s05adkcenb9vxw1x3pk74i73fdp"
+}

@@ -1,0 +1,47 @@
+{
+  "os": "Windows-10-10.0.26200-SP0",
+  "python": "CPython 3.10.5",
+  "startedAt": "2026-03-22T02:10:37.347939Z",
+  "args": [
+    "--mode",
+    "optuna",
+    "--stage",
+    "2",
+    "--trials",
+    "5",
+    "--trial-epochs",
+    "100",
+    "--wandb"
+  ],
+  "program": "D:\\PhD - resources\\Model resourses\\test model\\Visual-Question-Answering\\main.py",
+  "codePath": "main.py",
+  "codePathLocal": "main.py",
+  "email": "tuantranphuong@gmail.com",
+  "root": "D:\\PhD - resources\\Model resourses\\test model\\Visual-Question-Answering",
+  "host": "magicknight_pc",
+  "executable": "D:\\PhD - resources\\Model resourses\\VQA_VizWiz\\Model\\Scripts\\python.exe",
+  "cpu_count": 6,
+  "cpu_count_logical": 12,
+  "gpu": "NVIDIA GeForce RTX 3060",
+  "gpu_count": 1,
+  "disk": {
+    "/": {
+      "total": "524286947328",
+      "used": "383840608256"
+    }
+  },
+  "memory": {
+    "total": "34180567040"
+  },
+  "gpu_nvidia": [
+    {
+      "name": "NVIDIA GeForce RTX 3060",
+      "memoryTotal": "12884901888",
+      "cudaCores": 3584,
+      "architecture": "Ampere",
+      "uuid": "GPU-b0eac7de-e3df-43b9-6224-6e9a8510b68b"
+    }
+  ],
+  "cudaVersion": "12.7",
+  "writerId": "3zqbvoqnmtcmgvg8b2jmy7ubd432rxjb"
+}
